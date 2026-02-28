@@ -1,0 +1,234 @@
+:root {
+  --primary: #FF5A5F;
+  --secondary: #087E8B;
+  --dark: #2F2D2E;
+  --light: #F5F5F5;
+  --success: #3CEDB2;
+  --bg-gradient: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+}
+
+body {
+  width: 350px;
+  margin: 0;
+  font-family: 'Outfit', sans-serif;
+  background: var(--bg-gradient);
+  color: var(--dark);
+}
+
+.header {
+  background: linear-gradient(90deg, var(--primary), #ff8a8e);
+  color: white;
+  padding: 15px;
+  text-align: center;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.header p {
+  margin: 5px 0 0 0;
+  font-size: 12px;
+  font-weight: 300;
+  opacity: 0.9;
+}
+
+.tabs {
+  display: flex;
+  background: white;
+  margin: 15px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.tab-btn {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 10px 5px;
+  font-size: 11px;
+  font-family: inherit;
+  font-weight: 500;
+  cursor: pointer;
+  color: #666;
+  transition: all 0.3s;
+}
+
+.tab-btn.active {
+  background: var(--primary);
+  color: white;
+}
+
+.tab-content {
+  display: none;
+  padding: 0 15px 15px;
+}
+
+.tab-content.active {
+  display: block;
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: var(--secondary);
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-family: inherit;
+  margin-bottom: 10px;
+  outline: none;
+}
+
+input[type="text"]:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(255, 90, 95, 0.2);
+}
+
+.action-btn {
+  width: 100%;
+  padding: 12px;
+  background: var(--secondary);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.1s, box-shadow 0.2s;
+}
+
+.action-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(8, 126, 139, 0.3);
+}
+
+.action-btn:active {
+  transform: translateY(1px);
+}
+
+.result-box {
+  margin-top: 15px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.result-box h4 {
+  margin: 10px 0 5px 0;
+  font-size: 13px;
+  color: var(--primary);
+}
+
+.result-box h4:first-child {
+  margin-top: 0;
+}
+
+.result-box ul {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 12px;
+  color: #444;
+}
+
+.result-box p {
+  margin: 0;
+  font-size: 12px;
+  color: #444;
+  word-break: break-word;
+}
+
+textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 12px;
+  resize: none;
+  box-sizing: border-box;
+  background: #fdfdfd;
+}
+
+.desc {
+  font-size: 12px;
+  color: #666;
+  margin-top: 0;
+}
+
+.score-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.score-circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: conic-gradient(var(--success) 0%, #eee 0%);
+  display: flex;
+  justify-items: center;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 700;
+  transition: background 0.3s;
+}
+
+.score-circle span {
+  background: white;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.checklist-items {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.checklist-items label {
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+input[type="checkbox"] {
+  accent-color: var(--success);
+  width: 16px;
+  height: 16px;
+}

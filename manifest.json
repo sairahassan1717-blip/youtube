@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Growth Booster",
+  "version": "1.0",
+  "description": "Boost your YouTube channel with SEO, thumbnail helpers, and an upload checklist. Ideal for kids & educational content!",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "*://*.youtube.com/*",
+    "*://studio.youtube.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}

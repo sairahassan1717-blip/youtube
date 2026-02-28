@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>YouTube Growth Booster</title>
+  <link rel="stylesheet" href="popup.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="header">
+    <h1>🚀 Growth Booster</h1>
+    <p>For Kids & Educational Channels</p>
+  </div>
+
+  <div class="tabs">
+    <button class="tab-btn active" data-tab="seo">SEO</button>
+    <button class="tab-btn" data-tab="thumbnail">Thumbnail</button>
+    <button class="tab-btn" data-tab="competitor">Analyzer</button>
+    <button class="tab-btn" data-tab="checklist">Checklist</button>
+  </div>
+
+  <div class="tab-content active" id="seo">
+    <h3>SEO Generator</h3>
+    <input type="text" id="video-topic" placeholder="e.g., Learning Colors">
+    <button id="btn-generate-seo" class="action-btn">Generate Ideas</button>
+    
+    <div class="result-box" id="seo-results" style="display: none;">
+      <h4>Viral Titles</h4>
+      <ul id="seo-titles"></ul>
+      <h4>Top Tags</h4>
+      <p id="seo-tags"></p>
+      <h4>Optimized Description</h4>
+      <textarea id="seo-desc" rows="3" readonly></textarea>
+    </div>
+  </div>
+
+  <div class="tab-content" id="thumbnail">
+    <h3>Thumbnail Helper</h3>
+    <button id="btn-thumb-ideas" class="action-btn">Get Kids Niche Ideas</button>
+    <div class="result-box" id="thumb-results" style="display: none;">
+      <h4>Emotional Text Ideas</h4>
+      <ul id="thumb-text"></ul>
+      <h4>Color Palette</h4>
+      <p id="thumb-colors"></p>
+      <h4>Facial Expressions</h4>
+      <p id="thumb-faces"></p>
+    </div>
+  </div>
+
+  <div class="tab-content" id="competitor">
+    <h3>Competitor Analyzer</h3>
+    <p class="desc">Open a YouTube video page to analyze its title.</p>
+    <button id="btn-analyze" class="action-btn">Analyze Current Video</button>
+    <div class="result-box" id="analyze-results" style="display: none;">
+      <h4>Current Title</h4>
+      <p id="current-title"></p>
+      <h4>Better Title Suggestions</h4>
+      <ul id="better-titles"></ul>
+    </div>
+  </div>
+
+  <div class="tab-content" id="checklist">
+    <h3>Upload Checklist</h3>
+    <div class="score-container">
+      <div class="score-circle">
+        <span id="seo-score">0</span>%
+      </div>
+      <p>SEO Score</p>
+    </div>
+    
+    <div class="checklist-items">
+      <label><input type="checkbox" class="check-item"> Title optimized</label>
+      <label><input type="checkbox" class="check-item"> Description optimized</label>
+      <label><input type="checkbox" class="check-item"> Tags added</label>
+      <label><input type="checkbox" class="check-item"> Thumbnail strong</label>
+      <label><input type="checkbox" class="check-item"> End screen added</label>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
